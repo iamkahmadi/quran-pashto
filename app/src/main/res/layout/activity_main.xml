@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@color/light_background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- App Title -->
+    <TextView
+        android:text="قرآن پښتو ترجمة"
+        android:textSize="28sp"
+        android:textColor="@color/primary_color"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Reading actions -->
+    <Button
+        android:id="@+id/btnReadLast"
+        android:text="وروستۍ پاڼه ولولئ"
+        android:textAllCaps="false"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnReadStart"
+        android:text="له پیل څخه ولولئ"
+        android:textAllCaps="false"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="200dp"
+        android:layout_height="1dp"
+        android:background="@color/delete_red"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Navigation buttons -->
+    <Button
+        android:id="@+id/btnSurahs"
+        android:text="سورة"
+        android:textAllCaps="false"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnParahs"
+        android:text="پاره"
+        android:textAllCaps="false"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Bookmarks -->
+    <Button
+        android:id="@+id/btnBookmarks"
+        android:text="ښودل شوي نښانونه"
+        android:textAllCaps="false"
+        android:layout_width="260dp"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

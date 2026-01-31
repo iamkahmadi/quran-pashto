@@ -1,0 +1,77 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_background">
+
+    <!-- Quran Pages -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:clipChildren="false"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"/>
+
+    <!-- Bookmark Button -->
+    <ImageButton
+        android:id="@+id/btnBookmark"
+        android:layout_width="45dp"
+        android:layout_height="45dp"
+        android:layout_gravity="top|start"
+        android:layout_margin="3dp"
+        android:background="@drawable/round_panel_bg_light"
+        android:src="@drawable/baseline_bookmark_24"
+        android:contentDescription="د نښان اضافه کول"
+        app:tint="@color/primary_color"
+        android:elevation="6dp"/>
+
+    <!-- Page Indicator -->
+    <TextView
+        android:id="@+id/pageIndicator"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="60dp"
+        android:padding="5dp"
+        android:background="@drawable/round_panel_bg_light"
+        android:textColor="@color/primary_text"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Jump-to-page Panel -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="5dp"
+        android:gravity="center_vertical"
+        android:background="@drawable/round_panel_bg_light"
+        android:elevation="6dp">
+
+        <EditText
+            android:id="@+id/etPage"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:hint="د پاڼې نمبر"
+            android:inputType="number"
+            android:minHeight="48dp"
+            android:padding="4dp"
+            android:textColor="@color/primary_text"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnGoPage"
+            android:text="تلل"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/primary_color"
+            android:layout_marginStart="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</FrameLayout>
